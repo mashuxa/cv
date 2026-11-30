@@ -218,6 +218,17 @@ li::marker{color:#648ba9}
  .edu{font-size:10.5px}
  a{color:inherit!important;text-decoration:none!important}
 }
+/* Separate CV experience and AI-assisted development views */
+.cv-tabs{display:flex;flex-wrap:wrap;gap:9px;margin-top:39px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.cv-tab{appearance:none;border:1px solid var(--line);border-radius:7px;background:var(--soft);color:var(--text);font:inherit;font-size:13px;font-weight:650;cursor:pointer;padding:10px 16px}
+.cv-tab:hover{background:#edf3f9;border-color:#aec0d2}
+.cv-tab:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.cv-tab.is-active{background:var(--deep);color:#fff;border-color:var(--deep)}
+.cv-tab-panel[hidden]{display:none!important}
+.cv-tab-panel>section:first-child{margin-top:25px}
+.ai-paragraph{max-width:830px;font-size:14px;line-height:1.85;margin:0}
+@media(max-width:750px){.cv-tabs{margin-top:32px}.cv-tab{flex:1;padding:11px 9px;font-size:12px}.ai-paragraph{font-size:13.5px}}
+@media print{.cv-tabs{display:none!important}.cv-tab-panel>section:first-child{margin-top:17px}.ai-paragraph{font-size:10.8px;line-height:1.55}}
 </style>
 </head>
 <body>
@@ -240,7 +251,7 @@ li::marker{color:#648ba9}
 <section aria-label="О себе">
 <h2>Профессиональный профиль</h2>
 <p class="summary"><strong>Full-stack разработчик с более чем 8 годами коммерческого опыта</strong> в SaaS, e-commerce, event tech и AI-продуктах. Сильная frontend-экспертиза: <strong>React, Next.js, TypeScript</strong>, сложные интерфейсы, real-time приложения, GraphQL/REST API и управление состоянием. Практический опыт в backend-разработке, моделировании данных, интеграциях, Docker и CI/CD.</p>
-<p class="summary">Самостоятельно проектирую и развиваю <strong>AI-powered продукты end-to-end</strong>: от архитектуры монорепозитория, схемы PostgreSQL и ролевой модели до интерфейсов, API, AI/LLM-интеграций, семантического поиска, автоматизации, аналитики и эксплуатации. Использую <strong>Claude Code, OpenAI Codex, JetBrains AI, MCP и YouTrack</strong> как инструменты управляемой разработки с документированием решений и проверкой результата.</p>
+<p class="summary">Самостоятельно проектирую и развиваю <strong>AI-powered продукты end-to-end</strong>: от архитектуры монорепозитория, схемы PostgreSQL и ролевой модели до интерфейсов, API, AI/LLM-интеграций, семантического поиска, автоматизации, аналитики и эксплуатации.</p>
 </section>
 
 <section aria-label="Ключевые технологии">
@@ -257,6 +268,11 @@ li::marker{color:#648ba9}
 </div>
 </section>
 
+<nav class="cv-tabs" role="tablist" aria-label="Разделы резюме">
+  <button type="button" class="cv-tab is-active" id="tab-experience" data-cv-tab="experience" role="tab" aria-selected="true" aria-controls="panel-experience">Опыт работы</button>
+  <button type="button" class="cv-tab" id="tab-ai-development" data-cv-tab="ai-development" role="tab" aria-selected="false" aria-controls="panel-ai-development">AI-assisted Development</button>
+</nav>
+<div class="cv-tab-panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" tabindex="0">
 <section aria-label="Опыт работы">
 <h2>Опыт работы и ключевые проекты</h2>
 
@@ -270,7 +286,6 @@ li::marker{color:#648ba9}
  <ul>
   <li><strong>Спроектировала full-stack архитектуру с нуля:</strong> структуру монорепозитория, границы модулей, взаимодействие frontend и backend, API-контракты, фоновые задачи и интеграционные слои.</li>
   <li><strong>Разработала модель данных:</strong> сущности и отношения в PostgreSQL, схему таблиц, роли и права (RBAC), жизненный цикл мероприятий, регистрации, участников, билеты и уведомления; поддерживала документацию при развитии системы.</li>
-  <li><strong>Выстроила AI-assisted процесс разработки</strong> с JetBrains YouTrack, MCP, Claude Code и Codex: формализация требований, техническая документация, декомпозиция задач, реализация, code review и проверка изменений.</li>
  </ul>
  <p class="subhead">Frontend и продуктовые сценарии</p>
  <ul>
@@ -289,7 +304,7 @@ li::marker{color:#648ba9}
   <li><strong>Спроектировала платёжные сценарии Stripe / Stripe Connect</strong> для организаторов, участников и выплат; интеграция рассматривается как часть развития продукта, без утверждения о запущенном приёме платежей.</li>
   <li>Работала с Instagram-интеграцией и автоматизацией контента; для текущих публикаций выбрала Buffer. Подключала продуктовую аналитику и отслеживала качество пользовательских сценариев.</li>
  </ul>
- <p class="stack"><strong>Стек:</strong> Next.js, React, TypeScript, Java, Spring Boot, REST API, PostgreSQL, pgvector, Redis, WebSocket / SSE, Docker, GitLab CI/CD, DigitalOcean, LLM APIs, embeddings, vector search, MCP, YouTrack, Claude Code, Codex, Stripe (архитектура), Google Analytics 4.</p>
+ <p class="stack"><strong>Стек:</strong> Next.js, React, TypeScript, Java, Spring Boot, REST API, PostgreSQL, pgvector, Redis, WebSocket / SSE, Docker, GitLab CI/CD, DigitalOcean, LLM APIs, embeddings, vector search, Stripe (архитектура), Google Analytics 4.</p>
 </article>
 <div class="divider"></div>
 
@@ -415,44 +430,57 @@ li::marker{color:#648ba9}
 </section>
 
 
-<section class="agentic-section" aria-label="AI-assisted Engineering & Agentic Development">
-  <h2>AI-assisted Engineering &amp; Agentic Development</h2>
-  <p class="agentic-intro">Практический опыт организации полного цикла разработки программных продуктов с использованием AI-агентов — от проектирования архитектуры и технической документации до реализации, тестирования и поддержки production-систем.</p>
-  <div class="agentic-sections">
-    <div class="agentic-group">
-      <h3>Architecture &amp; Specification-driven Development</h3>
-      <ul>
-        <li>Начинаю разработку с проектирования системы: определяю доменные сущности, структуру базы данных, связи, роли пользователей, бизнес-логику, API-контракты и внешние интеграции.</li>
-        <li>Использую AI для проработки архитектурных вариантов, подготовки и уточнения технических спецификаций, анализа зависимостей и потенциальных рисков.</li>
-        <li>Организую документацию и управление задачами в JetBrains YouTrack, поддерживая связь между требованиями и реализацией.</li>
-      </ul>
-    </div>
-    <div class="agentic-group">
-      <h3>AI Agent Workflow &amp; Orchestration</h3>
-      <ul>
-        <li>Использую Claude Code, OpenAI Codex и JetBrains AI-инструменты для реализации функциональности, рефакторинга, анализа кода и подготовки тестов.</li>
-        <li>Применяю MCP для подключения агентов к инструментам разработки, документации и внешним источникам контекста.</li>
-        <li>Декомпозирую крупные задачи на отдельные этапы, формулирую технические требования, ограничения и критерии приёмки.</li>
-        <li>Организую работу агентов с учётом существующей архитектуры, зависимостей между frontend, backend и базой данных.</li>
-      </ul>
-    </div>
-    <div class="agentic-group">
-      <h3>Engineering Quality &amp; Ownership</h3>
-      <ul>
-        <li>Проверяю предлагаемые AI-агентами архитектурные и технические решения, оцениваю их согласованность с общей системой.</li>
-        <li>Провожу ревью сгенерированного кода, проверяю API-контракты, изменения схемы данных, обработку ошибок и пограничные сценарии.</li>
-        <li>Использую тестирование, анализ логов и результаты CI/CD для проверки изменений и исправления проблем.</li>
-        <li>Сохраняю ответственность за технические решения, качество реализации и работоспособность продукта.</li>
-      </ul>
-    </div>
-  </div>
-  <p class="agentic-tools"><strong>Tools:</strong> Claude Code, OpenAI Codex, JetBrains AI, YouTrack, MCP, Git, CI/CD, AI-assisted Code Review, Technical Documentation.</p>
+</div>
+<div class="cv-tab-panel" id="panel-ai-development" role="tabpanel" aria-labelledby="tab-ai-development" tabindex="0" hidden>
+<section class="agentic-section" aria-label="Опыт AI-assisted разработки">
+  <h2>AI-assisted Development</h2>
+  <p class="ai-paragraph">Выстраиваю <strong>documentation-first / specification-driven</strong> процесс разработки с AI-агентами: сначала проектирую архитектуру приложения, доменную модель и структуру базы данных (таблицы, связи, ограничения), описываю роли пользователей, бизнес-логику, API-контракты и интеграции; фиксирую решения, технические требования и критерии приёмки в документации и задачах YouTrack. Затем декомпозирую реализацию на этапы и использую <strong>Claude Code, OpenAI Codex, JetBrains AI и MCP</strong> для разработки, рефакторинга и тестирования. Проверяю предлагаемые решения, провожу code review, контролирую изменения схемы данных и API, результаты тестов и CI/CD, сохраняя ответственность за архитектуру, качество кода и работу системы в production.</p>
 </section>
+</div>
 
 <section class="last-section" aria-label="Образование">
 <h2>Образование</h2>
 <p class="edu"><strong>Белорусский государственный технологический университет</strong> · Инженер · 2009–2014</p>
 </section>
 </main>
+<script>
+(() => {
+  const tabs = Array.from(document.querySelectorAll('[data-cv-tab]'));
+  const panels = Array.from(document.querySelectorAll('.cv-tab-panel'));
+  const valid = new Set(tabs.map(tab => tab.dataset.cvTab));
+  function activate(id, focus = false) {
+    const selected = valid.has(id) ? id : 'experience';
+    tabs.forEach(tab => {
+      const active = tab.dataset.cvTab === selected;
+      tab.classList.toggle('is-active', active);
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      if (active && focus) tab.focus();
+    });
+    panels.forEach(panel => panel.hidden = panel.id !== 'panel-' + selected);
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => {
+      const id = tab.dataset.cvTab;
+      activate(id);
+      history.replaceState(null, '', '#' + id);
+    });
+    tab.addEventListener('keydown', event => {
+      let next;
+      if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (index + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (index - 1 + tabs.length) % tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length - 1;
+      else return;
+      event.preventDefault();
+      const id = tabs[next].dataset.cvTab;
+      activate(id, true);
+      history.replaceState(null, '', '#' + id);
+    });
+  });
+  window.addEventListener('hashchange', () => activate(location.hash.slice(1)));
+  activate(location.hash.slice(1));
+})();
+</script>
 </body>
 </html>
