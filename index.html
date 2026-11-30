@@ -7,79 +7,216 @@
 <meta name="description" content="Резюме Марии Куликовой: Senior Full-stack Developer, AI Product Engineer, React, Next.js, TypeScript, Java, Spring Boot, PostgreSQL, AI/LLM integrations.">
 <title>Мария Куликова — Senior Full-stack Developer / AI Product Engineer</title>
 <style>
-:root{--ink:#17253a;--text:#29394d;--muted:#617187;--primary:#1e5fa8;--line:#d5dfeb;--paper:#ffffff;--page:#e9edf3;--soft:#f5f8fc}
+:root{
+ --ink:#1d2b3d;--text:#344356;--muted:#69788b;
+ --primary:#315e83;--deep:#182b42;--line:#dce4ec;
+ --paper:#ffffff;--page:#eff2f5;--soft:#f6f9fc;
+}
 *{box-sizing:border-box}
 html{font-size:15px;scroll-behavior:smooth}
-body{margin:0;padding:34px 16px;background:var(--page);font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;color:var(--text);line-height:1.47;-webkit-font-smoothing:antialiased}
-.resume{max-width:920px;margin:auto;background:var(--paper);padding:52px 64px 60px;box-shadow:0 14px 48px rgba(20,40,65,.12);border:1px solid #dfe5ec;border-radius:7px}
-.topline{height:5px;width:82px;background:var(--primary);margin-bottom:23px}
-header h1{font-size:34px;line-height:1.16;letter-spacing:-.8px;margin:0 0 8px;font-weight:750;color:var(--ink)}
-header .headline{font-size:18px;font-weight:700;color:var(--primary);line-height:1.4;margin:0 0 15px}
-.contacts{display:flex;flex-wrap:wrap;gap:5px 17px;font-size:12.7px;color:var(--text);margin-bottom:9px}
-.contacts span{white-space:nowrap}
-.contacts a,.entry a{color:var(--primary);text-decoration:none}
-.conditions{font-size:12px;color:var(--muted);margin:0}
-section{margin-top:26px}
-h2{display:flex;align-items:center;gap:14px;margin:0 0 13px;font-size:14px;line-height:1.3;text-transform:uppercase;letter-spacing:1.15px;font-weight:800;color:var(--primary)}
-h2::after{content:"";flex:1;border-top:1px solid var(--line)}
-p{margin:0 0 9px} .summary{font-size:14px;line-height:1.57}
-strong{font-weight:700;color:var(--ink)}
-.skills{display:grid;grid-template-columns:1fr;gap:6px;margin:0}
-.skill{font-size:12.6px;line-height:1.45}
-.skill b{color:var(--ink)}
-.entry{margin:22px 0 0}
-.entry:first-of-type{margin-top:0}
-.entry-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:4px}
-h3{font-size:17px;line-height:1.28;color:var(--ink);margin:0 0 4px;font-weight:750}
-.entry-role{font-size:12.8px;font-weight:700;color:var(--primary);margin:0}
-.entry-dates{font-size:12.4px;color:var(--muted);font-weight:700;white-space:nowrap;padding-top:3px}
-.entry-intro{font-size:13.2px;line-height:1.48;margin:9px 0 9px}
-.subhead{font-size:12.4px;font-weight:800;color:var(--ink);text-transform:uppercase;letter-spacing:.55px;margin:13px 0 5px}
-ul{margin:0 0 9px;padding-left:18px}
-li{font-size:12.8px;line-height:1.49;margin:0 0 5px;padding-left:2px}
-li::marker{color:var(--primary)}
-.stack{font-size:12.3px;line-height:1.52;color:var(--muted);margin:8px 0 0}
-.stack strong{color:var(--ink)}
-.nested-entry{margin:20px 0 0}
+body{
+ margin:0;padding:52px 22px;background:var(--page);
+ font-family:Inter,"Segoe UI",Arial,Helvetica,sans-serif;
+ font-weight:400;color:var(--text);line-height:1.6;
+ -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+.resume{
+ max-width:980px;margin:0 auto;padding:68px 82px 76px;
+ background:var(--paper);border:1px solid #dfe5ec;
+ border-radius:12px;box-shadow:0 12px 50px rgba(27,43,61,.075);
+}
+.topline{width:46px;height:5px;border-radius:4px;background:var(--primary);margin-bottom:20px}
+header{
+ padding-bottom:30px;border-bottom:1px solid var(--line);margin-bottom:8px;
+}
+header:before{
+ content:"CURRICULUM VITAE";display:block;margin-bottom:12px;
+ color:#708199;font-size:10px;font-weight:800;letter-spacing:2.5px;
+}
+header h1{
+ color:var(--deep);font-size:43px;line-height:1.13;
+ font-weight:800;letter-spacing:-1.6px;margin:0 0 10px;
+}
+header .headline{
+ color:var(--primary);font-size:18px;line-height:1.45;
+ font-weight:650;letter-spacing:-.3px;margin:0 0 23px;
+}
+.contacts{
+ display:flex;flex-wrap:wrap;column-gap:23px;row-gap:8px;
+ font-size:12.4px;line-height:1.5;color:#46576a;margin-bottom:19px;
+}
+.contacts span{white-space:normal}
+a{color:var(--primary);text-underline-offset:2px}
+.contacts a,.entry a{font-weight:550;text-decoration:none}
+a:hover{text-decoration:underline}
+.conditions{
+ margin:0;padding:10px 14px;border-left:3px solid #8a9eb3;
+ color:#516277;background:var(--soft);border-radius:0 5px 5px 0;
+ font-size:12.2px;line-height:1.5;
+}
+section{margin-top:37px}
+h2{
+ display:flex;align-items:center;gap:12px;
+ font-size:19px;line-height:1.35;letter-spacing:-.5px;
+ font-weight:750;color:var(--deep);margin:0 0 20px;
+}
+h2:before{
+ content:"";height:18px;width:4px;flex-shrink:0;
+ background:var(--primary);border-radius:3px;
+}
+h2:after{
+ content:"";height:1px;background:var(--line);
+ flex:1;margin-left:5px;
+}
+p{margin:0 0 12px}
+.summary{font-size:14.5px;line-height:1.72;max-width:780px}
+strong,b{color:var(--ink);font-weight:700}
+.skills{
+ display:flex;flex-direction:column;gap:0;overflow:hidden;
+ border:1px solid var(--line);border-radius:9px;background:#fff;
+}
+.skill{
+ display:flex;gap:18px;align-items:baseline;
+ padding:12px 17px;border-bottom:1px solid #e8edf2;
+ font-size:12.5px;line-height:1.62;
+}
+.skill:nth-child(even){background:#fbfcfe}
+.skill:last-child{border-bottom:0}
+.skill b{
+ flex:0 0 146px;color:var(--deep);
+ font-size:12.3px;font-weight:750;line-height:1.4;
+}
+.entry{
+ position:relative;margin:0;padding:0 0 28px 25px;
+ border-left:1px solid #cfdae6;
+}
+.entry:before{
+ content:"";position:absolute;left:-5px;top:8px;
+ width:9px;height:9px;border-radius:50%;
+ border:2px solid #fff;background:#4f789b;
+ box-shadow:0 0 0 1px #cfdae6;
+}
+.entry:last-of-type{padding-bottom:0;border-left-color:transparent}
+.entry-head{
+ display:flex;justify-content:space-between;
+ align-items:flex-start;column-gap:20px;row-gap:7px;
+ margin-bottom:11px;
+}
+h3{
+ margin:0 0 5px;font-size:17px;font-weight:750;
+ line-height:1.35;letter-spacing:-.25px;color:var(--deep);
+}
+.entry-role{
+ margin:0;color:var(--primary);
+ font-size:12.3px;font-weight:650;line-height:1.5;
+}
+.entry-dates{
+ flex-shrink:0;white-space:nowrap;margin-top:1px;
+ background:#f0f5f9;color:#526b85;border:1px solid #e2eaf1;
+ border-radius:5px;padding:4px 9px;
+ font-size:11.2px;font-weight:700;line-height:1.4;
+}
+.entry-intro{font-size:13.1px;line-height:1.67;margin:0 0 13px}
+.subhead{
+ margin:19px 0 8px;color:#3b5f7c;
+ font-size:11px;font-weight:800;line-height:1.4;
+ letter-spacing:1px;text-transform:uppercase;
+}
+ul{padding-left:19px;margin:0 0 13px}
+li{font-size:12.7px;line-height:1.67;padding-left:4px;margin:0 0 8px}
+li::marker{color:#648ba9}
+.stack{
+ margin:14px 0 0;padding:10px 13px;
+ background:#f7f9fc;border-left:2px solid #adc1d4;
+ border-radius:0 5px 5px 0;color:#586b7d;
+ font-size:11.8px;line-height:1.65;
+}
+.stack strong{color:var(--deep)}
+.divider{height:0;margin:0;background:transparent}
+.nested-entry{margin:17px 0 0}
 .nested-entry h3{font-size:15px}
-.edu{font-size:13px;line-height:1.55}
-.note{font-size:12.4px;color:var(--muted)}
-.divider{height:1px;background:var(--line);margin:19px 0 0}
-.last-section{margin-top:27px}
-@media(max-width:680px){body{padding:0;background:white}.resume{padding:30px 22px;border:none;box-shadow:none;border-radius:0}header h1{font-size:30px}.headline{font-size:17px!important}.contacts{gap:4px 12px}.entry-head{display:block}.entry-dates{display:block;margin-top:4px}.skills{gap:7px}}
-@page{size:A4;margin:14mm 16mm 16mm}
+.edu{font-size:13px;line-height:1.65}
+.note{font-size:12px;color:var(--muted)}
+.last-section{margin-top:36px}
+.agentic-intro{
+ color:var(--text);font-size:13.5px;line-height:1.7;
+ margin:-3px 0 19px;
+}
+.agentic-sections{
+ display:flex;flex-direction:column;gap:0;
+ border:1px solid var(--line);border-radius:9px;
+ overflow:hidden;
+}
+.agentic-group{
+ padding:19px 22px 10px;border-bottom:1px solid var(--line);
+ background:#fff;
+}
+.agentic-group:nth-child(even){background:#fbfcfe}
+.agentic-group:last-child{border-bottom:0}
+.agentic-group h3{
+ color:var(--primary);font-size:13px;line-height:1.4;
+ letter-spacing:.1px;margin:0 0 11px;
+}
+.agentic-group ul{margin:0 0 5px}
+.agentic-group li{font-size:12.6px;line-height:1.64;margin-bottom:8px}
+.agentic-tools{
+ margin-top:14px;padding:11px 15px;
+ background:var(--soft);border-radius:6px;
+ color:#526479;font-size:12px;line-height:1.6;
+}
+@media(max-width:750px){
+ body{padding:0;background:#fff}
+ .resume{border:0;border-radius:0;box-shadow:none;padding:38px 23px 60px}
+ header h1{font-size:35px}
+ header .headline{font-size:16px}
+ .contacts{column-gap:13px;row-gap:7px}
+ section{margin-top:32px}
+ .entry-head{display:block}
+ .entry-dates{display:inline-block;margin-top:8px}
+ .skill{display:block;padding:11px 13px}
+ .skill b{display:block;margin-bottom:4px}
+ h2{font-size:17px}
+ .agentic-group{padding:16px 15px 8px}
+}
+@page{size:A4;margin:15mm 16mm}
 @media print{
-:root{--ink:#0f1e30;--text:#223246;--muted:#53647a;--primary:#17518f;--line:#c4d1df}
-html{font-size:14px}
-body{padding:0;margin:0;background:white;line-height:1.37;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.resume{width:auto;max-width:none;padding:0;margin:0;box-shadow:none;border:0;border-radius:0}
-.topline{margin-bottom:15px;height:4px}
-header h1{font-size:29px;margin-bottom:6px}
-header .headline{font-size:16px;margin-bottom:10px}
-.contacts{font-size:10.7px;gap:4px 13px;margin-bottom:7px}
-.conditions{font-size:10.5px}
-section{margin-top:20px}
-h2{font-size:12px;letter-spacing:0;margin-bottom:10px;gap:10px;break-after:avoid}
-.summary{font-size:11.8px;line-height:1.43}
-.skill{font-size:10.6px;line-height:1.39}
-.skills{gap:4px}
-.entry{margin-top:18px}
-h3{font-size:14px;margin-bottom:4px;break-after:avoid}
-.entry-head{break-after:avoid}
-.entry-role{font-size:10.8px}
-.entry-dates{font-size:10.5px}
-.entry-intro{font-size:11.2px;line-height:1.42;margin:7px 0}
-.subhead{font-size:10.7px;margin:10px 0 4px;break-after:avoid}
-li{font-size:11px;line-height:1.38;margin-bottom:4px;break-inside:avoid}
-ul{margin-bottom:6px;padding-left:16px}
-.stack{font-size:10.7px;line-height:1.42;margin:7px 0 0}
-.nested-entry{margin-top:14px}
-.nested-entry h3{font-size:12px}
-.edu{font-size:11px}
-.note{font-size:10px}
-.divider{margin-top:13px}
-.last-section{margin-top:18px}
-a{color:inherit!important;text-decoration:none!important}
+ :root{--ink:#172537;--text:#2c3a4b;--muted:#53657a;--primary:#305b7c;--line:#d1dce7}
+ html{font-size:13px}
+ body{padding:0;background:#fff;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .resume{max-width:none;padding:0;border:0;border-radius:0;box-shadow:none}
+ .topline{width:32px;height:3px;margin-bottom:10px}
+ header{padding-bottom:12px;margin-bottom:0}
+ header:before{font-size:7.6px;letter-spacing:1.6px;margin-bottom:5px}
+ header h1{font-size:27px;line-height:1.15;letter-spacing:-.6px;margin-bottom:5px}
+ header .headline{font-size:13.5px;margin-bottom:10px}
+ .contacts{gap:3px 13px;font-size:9.5px;margin-bottom:9px}
+ .conditions{font-size:9.5px;padding:5px 8px;border-left-width:2px}
+ section{margin-top:17px}
+ h2{font-size:12.2px;line-height:1.3;letter-spacing:0;margin-bottom:10px;gap:8px;break-after:avoid}
+ h2:before{width:3px;height:13px}
+ .summary{font-size:10.8px;line-height:1.52;margin-bottom:7px}
+ .skills{border-radius:0}
+ .skill{padding:5px 9px;gap:9px;font-size:9.7px;line-height:1.46}
+ .skill b{flex-basis:108px;font-size:9.6px}
+ .entry{padding:0 0 12px 13px;border-left-color:#d1dce7}
+ .entry:before{left:-3.5px;top:6px;width:6px;height:6px;border-width:1px;box-shadow:none}
+ .entry-head{display:flex;gap:8px;margin-bottom:6px;break-after:avoid}
+ h3{font-size:12.2px;line-height:1.27;margin-bottom:3px;letter-spacing:0;break-after:avoid}
+ .entry-role{font-size:9.6px}
+ .entry-dates{font-size:9px;padding:2px 6px;border-radius:2px;white-space:nowrap}
+ .entry-intro{font-size:10.1px;line-height:1.45;margin-bottom:5px}
+ .subhead{font-size:9px;letter-spacing:.5px;margin:10px 0 4px;break-after:avoid}
+ ul{margin-bottom:7px;padding-left:14px}
+ li{font-size:9.8px;line-height:1.46;margin-bottom:4px;padding-left:2px;break-inside:avoid}
+ .stack{font-size:9.5px;line-height:1.46;margin-top:6px;padding:5px 7px;border-radius:0;break-inside:avoid}
+ .agentic-intro{font-size:10.3px;line-height:1.5;margin:0 0 9px}
+ .agentic-sections{border-radius:0;break-inside:auto}
+ .agentic-group{padding:9px 10px 5px;break-inside:auto}
+ .agentic-group h3{font-size:10.5px;break-after:avoid;margin-bottom:6px}
+ .agentic-group li{font-size:9.7px;line-height:1.45}
+ .agentic-tools{font-size:9.5px;margin-top:8px;padding:5px 8px}
+ .edu{font-size:10.5px}
+ a{color:inherit!important;text-decoration:none!important}
 }
 </style>
 </head>
@@ -275,6 +412,41 @@ a{color:inherit!important;text-decoration:none!important}
  <p class="entry-intro">Проектирование адаптивных интерфейсов для веб- и мобильных продуктов, прототипирование, проектирование UI-компонентов и дизайн-систем.</p>
  <p class="stack"><strong>Инструменты:</strong> Figma, Adobe Photoshop, InVision.</p>
 </article>
+</section>
+
+
+<section class="agentic-section" aria-label="AI-assisted Engineering & Agentic Development">
+  <h2>AI-assisted Engineering &amp; Agentic Development</h2>
+  <p class="agentic-intro">Практический опыт организации полного цикла разработки программных продуктов с использованием AI-агентов — от проектирования архитектуры и технической документации до реализации, тестирования и поддержки production-систем.</p>
+  <div class="agentic-sections">
+    <div class="agentic-group">
+      <h3>Architecture &amp; Specification-driven Development</h3>
+      <ul>
+        <li>Начинаю разработку с проектирования системы: определяю доменные сущности, структуру базы данных, связи, роли пользователей, бизнес-логику, API-контракты и внешние интеграции.</li>
+        <li>Использую AI для проработки архитектурных вариантов, подготовки и уточнения технических спецификаций, анализа зависимостей и потенциальных рисков.</li>
+        <li>Организую документацию и управление задачами в JetBrains YouTrack, поддерживая связь между требованиями и реализацией.</li>
+      </ul>
+    </div>
+    <div class="agentic-group">
+      <h3>AI Agent Workflow &amp; Orchestration</h3>
+      <ul>
+        <li>Использую Claude Code, OpenAI Codex и JetBrains AI-инструменты для реализации функциональности, рефакторинга, анализа кода и подготовки тестов.</li>
+        <li>Применяю MCP для подключения агентов к инструментам разработки, документации и внешним источникам контекста.</li>
+        <li>Декомпозирую крупные задачи на отдельные этапы, формулирую технические требования, ограничения и критерии приёмки.</li>
+        <li>Организую работу агентов с учётом существующей архитектуры, зависимостей между frontend, backend и базой данных.</li>
+      </ul>
+    </div>
+    <div class="agentic-group">
+      <h3>Engineering Quality &amp; Ownership</h3>
+      <ul>
+        <li>Проверяю предлагаемые AI-агентами архитектурные и технические решения, оцениваю их согласованность с общей системой.</li>
+        <li>Провожу ревью сгенерированного кода, проверяю API-контракты, изменения схемы данных, обработку ошибок и пограничные сценарии.</li>
+        <li>Использую тестирование, анализ логов и результаты CI/CD для проверки изменений и исправления проблем.</li>
+        <li>Сохраняю ответственность за технические решения, качество реализации и работоспособность продукта.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="agentic-tools"><strong>Tools:</strong> Claude Code, OpenAI Codex, JetBrains AI, YouTrack, MCP, Git, CI/CD, AI-assisted Code Review, Technical Documentation.</p>
 </section>
 
 <section class="last-section" aria-label="Образование">
